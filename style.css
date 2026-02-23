@@ -1,0 +1,89 @@
+.div__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 300px;
+    gap: 90px;
+}
+
+.box1{
+      width: 100px;
+    height: 100px;
+    background-color: green;
+    border-radius: 50%;
+    animation-name: diyor;
+    animation-duration: 0;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0;
+}
+@keyframes diyor{
+    from{
+        margin-top: 0;
+    }
+    to{
+        margin-top: 0;
+    }
+
+}
+.box2{
+      width: 100px;
+    height: 100px;
+    background-color: blue;
+    border-radius: 50%;
+    animation-name: xojakbar;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0.3s;
+}
+@keyframes xojakbar{
+     from{
+        margin-top: 0;
+    }
+    to{
+        margin-top: -200px;
+    }
+}
+.box3{
+      width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    animation-name: umurzoq;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0.6s;
+}
+@keyframes umurzoq{
+     from{
+        margin-top: 0;
+    }
+    to{
+        margin-top: -200px;
+    }
+}
+.box4{
+         width: 100px;
+    height: 100px;
+    background-color: aqua;
+    border-radius: 50%;
+    animation-name: ganisher;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0.9s;
+}
+@keyframes ganisher{
+     from{
+        margin-top: 0;
+    }
+    to{
+        margin-top: -200px;
+    }
+}
